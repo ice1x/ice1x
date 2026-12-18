@@ -14,6 +14,7 @@ Backends, data platforms, AI/RAG systems. Previously: predictive monitoring for 
 - [SecLab](https://github.com/ice1x/SecLab) — no-code / low-code VST synthesizer constructor
 - [cold](https://github.com/ice1x/cold) — VST/AU sampler
 - [perldantic](https://github.com/ice1x/perldantic) — Pydantic for Perl with Rust core
+- [shqaff](https://github.com/ice1x/shqaff) — DB-backed task queue in Python
 - prefix trie in [Python](https://github.com/ice1x/prefix_tree), [Go](https://github.com/ice1x/go-prefix-trie) and [Rust](https://github.com/ice1x/rust_prefix_tree) — powers [autocomplete-full-name](https://github.com/ice1x/autocomplete-full-name)
 
 ### Stack
