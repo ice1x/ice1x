@@ -1,6 +1,6 @@
 # ice1x
 
-Data Platform Engineer · 20+ years in software
+Data Platform Engineer | ML Engineer · 20+ years in software
 
 Backends, data platforms, AI/RAG systems. Previously: predictive monitoring for industrial IoT, OSINT data pipelines, test automation.
 
